@@ -1,56 +1,76 @@
-CloseSecurityDoor
+ - [CloseSecurityDoor](#CloseSecurityDoor)
+ - [LockSecurityDoor](#LockSecurityDoor)
+ - [TriggerSecurityDoorAlarm](#TriggerSecurityDoorAlarm)
+ - [SolveSecurityDoorAlarm](#SolveSecurityDoorAlarm)
+ - [StartReactor](#StartReactor)
+ - [ModifyReactorWaveState](#ModifyReactorWaveState)
+ - [ForceCompleteReactor](#ForceCompleteReactor)
+ - [ForceCompleteLevel](#ForceCompleteLevel)
+ - [ForceFailLevel](#ForceFailLevel)
+ - [Countdown](#Countdown)
+ - [SetLevelFailCheckEnabled](#SetLevelFailCheckEnabled)
+ - [KillAllPlayers](#KillAllPlayers)
+ - [SolveSingleObjectiveItem](#SolveSingleObjectiveItem)
+ - [SetLightDataInZone](#SetLightDataInZone)
+ - [AlertEnemiesInZone](#AlertEnemiesInZone)
+ - [CleanupEnemiesInZone](#CleanupEnemiesInZone)
+ - [SaveCheckpoint](#SaveCheckpoint)
+ - [MoveExtractionWorldPosition](#MoveExtractionWorldPosition)
+ - [SetBlackoutEnabled](#SetBlackoutEnabled)
+
+# CloseSecurityDoor
 ```
 
 ```
-LockSecurityDoor
+# LockSecurityDoor
 ```
 
 ```
-TriggerSecurityDoorAlarm
+# TriggerSecurityDoorAlarm
 ```
 
 ```
-SolveSecurityDoorAlarm
+# SolveSecurityDoorAlarm
 ```
 
 ```
-StartReactor
+# StartReactor
 ```
 
 ```
-ModifyReactorWaveState
+# ModifyReactorWaveState
 ```
 
 ```
-ForceCompleteReactor
+# ForceCompleteReactor
 ```
 
 ```
-ForceCompleteLevel
+# ForceCompleteLevel
 ```
 
 ```
-ForceFailLevel
+# ForceFailLevel
 ```
 
 ```
-Countdown
+# Countdown
 ```
 
 ```
-SetLevelFailCheckEnabled
+# SetLevelFailCheckEnabled
 ```
 
 ```
-KillAllPlayers
+# KillAllPlayers
 ```
 
 ```
-SolveSingleObjectiveItem
+# SolveSingleObjectiveItem
 ```
 
 ```
-SetLightDataInZone
+# SetLightDataInZone
 ```
 
 ```
