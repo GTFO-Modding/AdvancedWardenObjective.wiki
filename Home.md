@@ -7,7 +7,7 @@
 {
 	"Type": "EVENT_NAME",
 
-	//Any Other objective event properties such as Trigger, WardenIntel, SoundID can be used
+	//Any Other objective event properties such as Delay, Trigger, WardenIntel, SoundID can be used
 
 	"SubObjective": {
 		"DoUpdate": false,
