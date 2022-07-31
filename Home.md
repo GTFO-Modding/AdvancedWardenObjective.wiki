@@ -1,1 +1,1 @@
-Welcome to the ExtendedWardenEvents wiki!
+# [List of Events](#Events)
