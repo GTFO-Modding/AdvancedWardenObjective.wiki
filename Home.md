@@ -1,8 +1,14 @@
+# How to Use
+ 1. Install
+ 2. Edit your DataBlock Event data as following formats / events
+
 # Default Format
 ```
 {
 	"Type": "EVENT_NAME",
+
 	//Any Other objective event properties such as Trigger, WardenIntel, SoundID can be used
+
 	"SubObjective": {
 		"DoUpdate": false,
 		"CustomSubObjectiveHeader": 15, //ID of new CustomSubObjectiveHeader
