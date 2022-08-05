@@ -140,6 +140,7 @@ STILL WIP Need to add Light Animation and Smooth Transition
 	"SetZoneLight": {
 		"Type": "SetZoneLightData", //RevertToOriginal, SetZoneLightData
 		"LightDataID": 20,
+		"TransitionDuration": 1.0,
 		"Seed": 0 //0 means it's random each time event has triggered
 	}
 }
