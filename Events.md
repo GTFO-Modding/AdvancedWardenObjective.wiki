@@ -24,7 +24,8 @@ CloseSecurityDoor
 	"Type": "CloseSecurityDoor",
 	"Layer": 0,
 	"DimensionIndex": 0,
-	"LocalIndex": 0
+	"LocalIndex": 0,
+	"CleanUpEnemiesBehind": true
 }
 ```
 LockSecurityDoor
