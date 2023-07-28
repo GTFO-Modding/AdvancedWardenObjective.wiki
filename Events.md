@@ -171,6 +171,46 @@ CleanupEnemiesInZone
 	}
 }
 ```
+SpawnHibernateInZone
+```
+{
+	"Type": "SpawnHibernateInZone",
+	"Layer": 0,
+	"DimensionIndex": 0,
+	"LocalIndex": 0,
+	"SpawnHibernates": {
+		"AreaIndex": -1, //-1 means random area
+		"EnemyID": 0,
+		"Count": 1,
+
+		//Position and Rotation is used when Count is 1
+		"Position": {
+			"x": 0.0,
+			"y": 0.0,
+			"z": 32.0
+		},
+		"Rotation": {
+			"x": 0.0,
+			"y": 90.0,
+			"z": 0.0
+		}
+	}
+}
+```
+SpawnScoutInZone
+```
+{
+	"Type": "SpawnScoutInZone",
+	"Layer": 0,
+	"DimensionIndex": 0,
+	"LocalIndex": 0,
+	"SpawnScouts": {
+		"GroupType": 3,
+		"Difficulty": 4,
+		"Count": 1
+	}
+}
+```
 SaveCheckpoint
 ```
 {
